@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1",
+  "versionCode": 3,
+  "versionName": "1.2",
   "force": false,
   "title": "发现新版本",
-  "changelog": "v1.1：全面改用原生 Material 3 组件重写界面，告别网页套壳；保留聊天/网关/模型/我的全部功能，修复安装签名兼容性。",
-  "apkUrl": "https://raw.githubusercontent.com/nb7891/nihaoai-update/main/nihaoai-v1.1.apk",
+  "changelog": "v1.2：修复聊天发送消息时的 JSON 解析错误，对话恢复正常，错误不再污染上下文。",
+  "apkUrl": "https://raw.githubusercontent.com/nb7891/nihaoai-update/main/nihaoai-v1.2.apk",
   "publishedAt": "2026-12-12"
 }
